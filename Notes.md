@@ -1,0 +1,1 @@
+我将PROJECT_SPECS_SUMMARY.md文件已到.kiro文件夹内。同时，请将.kiro文件夹内的所有文件建立一个对应的中文的项目文档。
